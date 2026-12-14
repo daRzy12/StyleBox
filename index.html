@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StyleBox — магазин одежды</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="#home">Style<span>Box</span></a>
+  <nav><a href="#home">Главная</a><a href="#catalog">Каталог</a><a href="#prices">Цены</a><a href="#contacts">Контакты</a></nav>
+  <a class="cart" href="#cart">Корзина <b id="count">0</b></a>
+</header>
+<main>
+<section class="hero" id="home">
+  <div><p class="eyebrow">НОВАЯ КОЛЛЕКЦИЯ</p><h1>Твой стиль.<br><em>Твои правила.</em></h1>
+  <p class="lead">Одежда на каждый день — просто, удобно и со вкусом.</p>
+  <a class="button" href="#catalog">Перейти в каталог</a></div>
+  <div class="hero-art"><div class="sun"></div><div class="fashion-card">SB<br><small>STYLEBOX</small></div></div>
+</section>
+<section class="section" id="catalog">
+  <div class="section-head"><div><p class="eyebrow">ВЫБИРАЙ СВОЁ</p><h2>Популярные товары</h2></div><p>Базовые вещи для твоего образа</p></div>
+  <div class="products">
+    <article class="product"><div class="product-art art1">01</div><h3>Худи Basic</h3><p>Удобное худи на каждый день</p><strong>2 990 ₽</strong><button onclick="add('Худи Basic',2990)">В корзину</button></article>
+    <article class="product"><div class="product-art art2">02</div><h3>Футболка Oversize</h3><p>Свободный крой и комфорт</p><strong>1 490 ₽</strong><button onclick="add('Футболка Oversize',1490)">В корзину</button></article>
+    <article class="product"><div class="product-art art3">03</div><h3>Куртка Street</h3><p>Для прогулок и города</p><strong>4 990 ₽</strong><button onclick="add('Куртка Street',4990)">В корзину</button></article>
+  </div>
+</section>
+<section class="section price-section" id="prices"><p class="eyebrow">ПОНЯТНЫЕ ЦЕНЫ</p><h2>Цены и доставка</h2><div class="price-grid"><div><b>От 1 490 ₽</b><span>Доступные базовые вещи</span></div><div><b>Бесплатно</b><span>Самовывоз по договорённости</span></div><div><b>2–5 дней</b><span>Примерный срок доставки</span></div></div></section>
+<section class="section cart-section" id="cart"><p class="eyebrow">ТВОЙ ВЫБОР</p><h2>Корзина</h2><div id="cart-items">Пока корзина пустая.</div><p class="total">Итого: <b id="total">0 ₽</b></p></section>
+<section class="contact" id="contacts"><div><p class="eyebrow">МЫ НА СВЯЗИ</p><h2>Есть вопросы?</h2><p>Напиши нам — поможем с выбором.</p></div><div class="contact-box"><b>StyleBox</b><p>Email: stylebox@example.com</p><p>Соцсети: @stylebox</p><small>Учебный демонстрационный проект</small></div></section>
+</main>
+<footer>© 2026 StyleBox · Учебный интернет-магазин</footer>
+<script src="script.js"></script>
+</body></html>
